@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu com Imagem</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* MENU NO TOPO DIREITO */
+    .menu {
+      position: fixed;
+      top: 10px;
+      right: 10px;
+    }
+
+    .menu button {
+      display: block;
+      margin-bottom: 8px;
+      padding: 10px 15px;
+      border: none;
+      background-color: #1e88e5;
+      color: white;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    /* IMAGEM CENTRAL */
+    .container {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container img {
+      width: 80%;
+      max-width: 300px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- MENU -->
+  <div class="menu">
+    <button>Home</button>
+    <button>Sobre</button>
+    <button>Contato</button>
+  </div>
+
+  <!-- IMAGEM NO MEIO -->
+  <div class="container">
+    <img src="https://www.bing.com/images/search?view=detailV2&ccid=2CSRze%2f5&id=CEAA6379D8CBA64056F163DB034F89DC12FB284E&thid=OIP.2CSRze_5Mwkb57An0gNcwwHaH5&mediaurl=https%3a%2f%2fe1.pngegg.com%2fpngimages%2f67%2f897%2fpng-clipart-meme-meme-illustration.png&cdnurl=https%3a%2f%2fth.bing.com%2fth%2fid%2fR.d82491cdeff933091be7b027d2035cc3%3frik%3dTij7EtyJTwPbYw%26pid%3dImgRaw%26r%3d0&exph=960&expw=900&q=meme+em+png+com+resolu%c3%a7%c3%a3o+baixa&mode=overlay&FORM=IQFRBA&ck=C25EEEB49EA0B533B8B66055B1FAE81F&selectedIndex=0&idpp=serp&ajaxhist=0&ajaxserp=0" alt="Imagem central">
+  </div>
+
+</body>
+</html>
